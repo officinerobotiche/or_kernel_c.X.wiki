@@ -1,1 +1,1 @@
-Welcome to the or_kernel_c.X wiki!
+In this kernel repositories are available all function to control all software task and all driver to control gpio in board and peripherals. 
