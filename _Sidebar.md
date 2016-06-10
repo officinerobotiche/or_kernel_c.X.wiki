@@ -2,6 +2,8 @@
 * [System](System)
    * [Module](Module)
    * [Events](Events)
+      * [Initialization](Initialization-event)
+      * [Launch event](Launch-an-event)
    * [Task-Mangager](Task-Manager)
 * [Peripherals](Peripherals)
    * [GPIO](GPIO)
